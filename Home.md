@@ -1,7 +1,5 @@
-# Wiki Home Page: Andrei Cruceru ID: 21901339
-## BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
-## CO452 Lesson : Tue 10:30 Nick (moved to Fri 10:30)
+# Wiki Home Page: Zak Smith ID: 22010861
+## BSc Game Development
 ## Course Work Assessment Part A
 1. [App01: LabClass]()   
 2. [App02: Ticket Machine]()   
@@ -9,4 +7,4 @@ A paragraph of your interests in computing and why you enrolled in your course
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B
 5. [App05: Stock App]()
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
+
