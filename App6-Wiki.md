@@ -3,12 +3,6 @@
 ## Description
 This is a text based RPG game made in Unity using C#. I have added extra features on top of the base requirements, mainly a basic UI and Buttons that automatically do basic features like movement and dynamic buttons for special features like opening chests and fighting.
 
-This application uses the **StockManager** and **Product** classes from App04 and adds a user interface class **StockApp** and a **Program** class which can be used to run the application without having to create any objects first.
-
-The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
-
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
-
 ## Requirements
 ### Feature Stage 1 - User Output   
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
