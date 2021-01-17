@@ -24,3 +24,4 @@ I have created a Zuul style game where the player is going though different laye
 
 |Test No| Proposed Test | Data Entered | Expected Result| Actual Result|
 | ------|:-------------:|:------------:|:--------------:|-------------:|
+| 4  | 4    | 4  | 4 |4 |
