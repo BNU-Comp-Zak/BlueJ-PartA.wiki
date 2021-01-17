@@ -7,6 +7,6 @@
 4. [App04: Stock Management]()
 ## Course Work Assessment Part B
 5. [App05: Stock App]()
-6. [App05: TextRPG](App6 Wiki)
+6. [App05: TextRPG](https://github.com/BNU-Comp-Zak/BlueJ-PartA/wiki/App6-Wiki)
 
 
