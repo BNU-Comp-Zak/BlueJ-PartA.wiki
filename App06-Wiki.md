@@ -55,6 +55,6 @@ Walkthough will be done though a live demonstration, but I will add some images 
 
 [1](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#1.png)
 [2](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#2.png)
-[3](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#3.png)
+[3](app6-TextRPG/img/#3.PNG)
 [4](https://raw.githubusercontent.com/BNU-Comp-Zak/BlueJ-PartA/master/app6-TextRPG/img/%234.PNG)
 
