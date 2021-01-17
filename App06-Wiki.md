@@ -28,9 +28,9 @@ I have created a Zuul style game where the player is going though different laye
 |02|Walk South|Press South Button|Player moves South|Player moves South|
 |03|Walk East|Press East Button|Player moves East|Player moves East|
 |04|Walk West|Press West Button|Player moves West|Player moves West|
-|05|Attack||||
-|06|Flee||||
-|07|Open Chest||||
-|08|Exit Floor||||
+|05|Attack when outside of combat|Press Attack Button when outside of combat|The button will do nothing|The player can't press that button|
+|06|Flee when outside of combat|Press the Flee button when outside of combat|The button will do nothing|The player can't press that button|
+|07|Open Chest when not by a chest|Press the open chest button when not by a chest|The button will do nothing|The player can't press that button|
+|08|Exit Floor when not by the exit|Press the exit floor button when not by an exit|The button will do nothing|The player can't press that button|
 |09|Can't walk that direction||||
 |10|Health Decrease||||
