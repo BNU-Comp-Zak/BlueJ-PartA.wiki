@@ -8,4 +8,5 @@
 ## Course Work Assessment Part B
 5. [App05: Stock App]()
 6. [App05: TextRPG]()
+[Arbitrary Link Text](App6 Wiki)
 
