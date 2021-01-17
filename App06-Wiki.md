@@ -22,8 +22,5 @@ I have created a Zuul style game where the player is going though different laye
 
 ##Black Box Testing:
 
-| Tables        | Are           | Cool  | test |
-| ------------- |:-------------:| :----:| ----:|
-| col 3 is      | right-aligned | $1600 |      |
-| col 2 is      | centered      |   $12 |      |
-| zebra stripes | are neat      |    $1 |      |
+|Test No| Proposed Test | Data Entered | Expected Result| Actual Result|
+| ------|:-------------:|:------------:|:--------------:|-------------:|
