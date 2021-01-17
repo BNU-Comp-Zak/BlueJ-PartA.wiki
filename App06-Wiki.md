@@ -25,6 +25,6 @@ I have created a Zuul style game where the player is going though different laye
 | Test No  | Are           | Cool  |
 | --|:-------------:| -----:|
 | | right-aligned | $1600 |
-| | centered      |   $12 |
+|fffffffff | centered      |   $12 |
 | | are neat      |    $1 |
 
