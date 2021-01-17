@@ -20,4 +20,11 @@ I have created a Zuul style game where the player is going though different laye
 4. There are 8 command words that I have decided to tie to buttons for ease of use.
 5. There is a clear objective. 
 
+##Black Box Testing:
+
+| Test No  | Are           | Cool  |
+| --|:-------------:| -----:|
+| | right-aligned | $1600 |
+| | centered      |   $12 |
+| | are neat      |    $1 |
 
