@@ -53,4 +53,5 @@ Walkthough will be done though a live demonstration, but I will add some images 
 2. Opening a chest
 3. Combat
 
+![Class Diagram](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#1.PNG)
 
