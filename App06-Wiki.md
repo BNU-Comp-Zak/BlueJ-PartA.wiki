@@ -32,5 +32,15 @@ I have created a Zuul style game where the player is going though different laye
 |06|Flee when outside of combat|Press the Flee button when outside of combat|The button will do nothing|The player can't press that button|
 |07|Open Chest when not by a chest|Press the open chest button when not by a chest|The button will do nothing|The player can't press that button|
 |08|Exit Floor when not by the exit|Press the exit floor button when not by an exit|The button will do nothing|The player can't press that button|
-|09|Can't walk that direction||||
-|10|Health Decrease||||
+|09|Attack when in combat|Press the attack button when in combat|The player will attack the enemy|As expected|
+|10|Flee when in combat| Press the flee button when in combat|The player will exit combat and take a bit of damage| As expected|
+|11|Open chest when by a chest|Press the open chest button when in a chest room|The chest will open and one of 4 events will happen|As expected|
+|12|
+|13|
+|14|
+|15|
+|16|
+|17|
+|18|
+|19|
+|20|
