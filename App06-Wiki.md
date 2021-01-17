@@ -20,7 +20,7 @@ I have created a Zuul style game where the player is going though different laye
 4. There are 8 command words that I have decided to tie to buttons for ease of use.
 5. There is a clear objective. 
 
-##Black Box Testing:
+## Black Box Testing:
 
 |Test No| Proposed Test | Data Entered | Expected Result| Actual Result|
 | ------|:-------------:|:------------:|:--------------:|-------------:|
@@ -35,7 +35,7 @@ I have created a Zuul style game where the player is going though different laye
 |09|Attack when in combat|Press the attack button when in combat|The player will attack the enemy|As expected|
 |10|Flee when in combat| Press the flee button when in combat|The player will exit combat and take a bit of damage| As expected|
 |11|Open chest when by a chest|Press the open chest button when in a chest room|The chest will open and one of 4 events will happen|As expected|
-|12|
+|12|Exit Floor when by the exit|Press the exit floor button when in an exit room|The player will go to the net level and the floor counter will increase|As expected|
 |13|
 |14|
 |15|
