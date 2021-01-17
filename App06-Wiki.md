@@ -24,13 +24,13 @@ I have created a Zuul style game where the player is going though different laye
 
 |Test No| Proposed Test | Data Entered | Expected Result| Actual Result|
 | ------|:-------------:|:------------:|:--------------:|-------------:|
-|01|Walk North||||
-|02|||||
-|03|||||
-|04|||||
-|05|||||
-|06|||||
-|07|||||
-|08|||||
-|09|||||
-|10|||||
+|01|Walk North|Press North Button|Player moves North|Player moves north|
+|02|Walk South|Press South Button|Player moves South|Player moves South|
+|03|Walk East|Press East Button|Player moves East|Player moves East|
+|04|Walk West|Press West Button|Player moves West|Player moves West|
+|05|Attack||||
+|06|Flee||||
+|07|Open Chest||||
+|08|Exit Floor||||
+|09|Can't walk that direction||||
+|10|Health Decrease||||
