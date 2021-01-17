@@ -22,9 +22,9 @@ I have created a Zuul style game where the player is going though different laye
 
 ##Black Box Testing:
 
-| Test No  | Are           | Cool  |
-| --|:-------------:| -----:|
+| Test No|Proposed Test|Data Entered|Expected Result|Actual Result|Comments|
+|01:-----|:-------------:| :-----:|
 | | right-aligned | $1600 |
-|fffffffff | centered      |   $12 |
+| | centered      |   $12 |
 | | are neat      |    $1 |
 
