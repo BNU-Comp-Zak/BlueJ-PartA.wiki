@@ -53,8 +53,18 @@ Walkthough will be done though a live demonstration, but I will add some images 
 2. Opening a chest
 3. Combat
 
-[1](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#1.png)
-[2](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#2.png)
-[3](app6-TextRPG/img/#3.PNG)
+[1](https://raw.githubusercontent.com/BNU-Comp-Zak/BlueJ-PartA/master/app6-TextRPG/img/%231.PNG)
+[2](https://raw.githubusercontent.com/BNU-Comp-Zak/BlueJ-PartA/master/app6-TextRPG/img/%232.PNG)
+[3](https://raw.githubusercontent.com/BNU-Comp-Zak/BlueJ-PartA/master/app6-TextRPG/img/%233.PNG)
 [4](https://raw.githubusercontent.com/BNU-Comp-Zak/BlueJ-PartA/master/app6-TextRPG/img/%234.PNG)
+
+## Application evaluation:
+
+The game can be improved with the following:
+1. Add more rooms.
+2. Add more enemies.
+3. Increase the difficulty, the deeper the player goes into the dungeon.
+4. Add a shop system, so the player can spend their gold and get better weapons and armor.
+5. Add a proper end goal, instead of "play until you die".
+
 
