@@ -53,5 +53,8 @@ Walkthough will be done though a live demonstration, but I will add some images 
 2. Opening a chest
 3. Combat
 
-[G](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#1.png)
+[1](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#1.png)
+[2](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#2.png)
+[3](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#3.png)
+[4](https://github.com/BNU-Comp-Zak/BlueJ-PartA/tree/master/app6-TextRPG/img/#4.png)
 
