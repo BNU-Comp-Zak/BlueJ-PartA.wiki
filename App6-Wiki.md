@@ -7,6 +7,17 @@ This is a text based RPG game made in Unity using C#. I have added extra feature
 You have been tasked with creating a new small version of Zuul to use as proof of concept.
 For this purpose you game should contain a minimum of 8 rooms for individual programmers, 12 rooms for a team of two and 16 rooms for a team of 3.
 The game prototype must include the following new features:-
-1. **Add** a new Product to stock list
-2. **Print** all the products in stock
-3. **Quit** the application
+1. Add a Player object with energy and a score.
+2. A set of Items that the player can pick up and use 
+3. A Map object that contains a set of interconnected rooms
+4. An increased set of recognized command words
+5. A clear single objective.
+
+I have created a Zuul style game where the player is going though different layers of a dungeon, fighting monsters and looting chests.
+1. I have a player object with energy and a score in the form of gold.
+2. There are items that the player can collect when fighting monsters.
+3. There is a 10 x 10 map with 4 rooms that randomly generate thought the map.
+4. There are 8 command words that I have decided to tie to buttons for ease of use.
+5. There is a clear objective. 
+
+
