@@ -45,5 +45,12 @@ I have created a Zuul style game where the player is going though different laye
 |19|
 |20|
 
-## Game Walkthough
+## Game Walkthough:
+
+Walkthough will be done though a live demonstration, but I will add some images here showing the following:
+
+1. Walking in each direction
+2. Opening a chest
+3. Combat
+
 
